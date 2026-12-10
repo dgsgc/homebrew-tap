@@ -15,7 +15,7 @@ cask "astro-session-downloader" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Astro Session Downloader.app"
 
