@@ -1,9 +1,9 @@
 cask "astro-session-downloader" do
   arch arm: "Apple-Silicon", intel: "Intel"
 
-  version "1.0.5"
-  sha256 arm:   "e4602e749e792203101433de9ed240239a069dfbc48b8bfaa97508a2f5ad1baa",
-         intel: "6e4d1f9aa996fa903d804bc23dca7aa02be7e7f9bf02283a0b99f3a5f8406a6d"
+  version "1.1.0"
+  sha256 arm:   "652c59abe3e5681e71c52c099005e31c71f845d2ae58a797bc5cf31765be0f3b",
+         intel: "89180edb3cca4d992d149e3af46abfa891d8b4572ce879d94e1522c02ae1833b"
 
   url "https://github.com/dgsgc/astro-session-downloader/releases/download/v#{version}/Astro-Session-Downloader-#{arch}.zip"
   name "Astro Session Downloader"
